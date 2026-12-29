@@ -20,6 +20,7 @@ If you were given this repository, do this:
 ### What you need
 
 - Web access to papers, their code and their project pages
+- `ffmpeg`, to turn the authors' videos into GIFs
 - The ability to write an HTML file and send it or share a link
 - A scheduler for the weekly run
 - Somewhere to keep `covered.md` and the edition number between runs
@@ -32,7 +33,7 @@ If you were given this repository, do this:
 2. **Read** each paper, and open its project page and code.
 3. **Choose** what matters. There is no fixed number of stories.
 4. **Write** in plain language: what the authors did, what they report, why they say it matters and which limits they state.
-5. **Show** the authors' own figures, videos and GIFs, credited and linked.
+5. **Show** the authors' own figures and GIFs, converting their videos to short GIFs, credited and linked to the original.
 6. **Fill** [`template.html`](skills/weekly-machine/template.html). Replace every `{{...}}`, repeat blocks as needed, and escape text taken from the web.
 7. **Check** the page at phone and laptop widths. No `{{` should remain, and every link and media file should load.
 8. **Deliver** it with the top three headlines in the message, then update `covered.md`.

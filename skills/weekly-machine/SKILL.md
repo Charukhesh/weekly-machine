@@ -35,7 +35,15 @@ Plain language. Each story says what the authors did, what they report, why they
 ## Figures, videos and GIFs
 - Use only the paper's own material. Show figures whole; do not crop, redraw or recolour them.
 - Under each, credit the authors, name the paper and figure number, link the source, and give its licence if stated.
-- Videos and GIFs: show them in the page where possible, otherwise show a still and link the original. Email may not play video, so always include the link.
+- Turn the authors' videos into GIFs and show those in the page (command below). Keep the authors' own GIFs as they are. Always link the original video.
+- A GIF is a short excerpt: pick the part that shows the result, usually 4 to 8 seconds. Do not change its speed, crop it or remove on-screen labels, and say "excerpt" in the caption.
+- If conversion fails, show the authors' figure or no picture, keep the video link and say so in the message.
+
+```bash
+ffmpeg -ss 0 -t 6 -i input.mp4 -vf "fps=10,scale='min(600,iw)':-2:flags=lanczos,split[a][b];[a]palettegen[p];[b][p]paletteuse" -loop 0 output.gif
+```
+
+Change `-ss` to the start of the part you want. If the file is over about 5 MB, shorten it or lower the width.
 - The edition is for the reader's own use. Do not publish it publicly unless every licence allows that.
 - A paper with no usable picture gets a text-only story.
 

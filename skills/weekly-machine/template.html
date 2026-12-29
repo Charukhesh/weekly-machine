@@ -15,7 +15,7 @@ h2,h3{font-family:'Libre Caslon Text',Georgia,serif;font-weight:700;text-wrap:ba
 h2{font-size:clamp(30px,4.4vw,46px);line-height:1.12;margin-bottom:10px}
 h3{font-size:22px;line-height:1.22;margin:10px 0 6px}
 .deck{font:italic 400 20px/1.4 'Libre Caslon Text',serif;color:#333;margin-bottom:14px}
-figure{margin:0}img,video{width:100%;height:auto;display:block}
+figure{margin:0}img{width:100%;height:auto;display:block}
 figcaption{font:400 12px/1.4 'Libre Franklin',sans-serif;color:#666;padding-top:6px}
 p+p{text-indent:1.3em}
 .src{font:400 13px 'Libre Franklin',sans-serif;margin-top:8px}a{color:#0b4f8a}
@@ -39,7 +39,7 @@ section>h4{font:600 15px 'Libre Franklin',sans-serif;margin-bottom:14px}
 <header><h1>The Weekly Machine</h1>
 <p><span>No. {{NUMBER}}</span><span>{{DATE}}</span><span>AI and robot learning research</span></p></header>
 
-<!-- A figure may hold <img> (photo, figure or GIF) or <video controls playsinline src="...">. Remove it if the paper has none. -->
+<!-- A figure holds an <img>: the authors' photo, figure or GIF (videos are converted to GIF). Remove it if the paper has none. -->
 <div class="front">
 <article>
 <h2>{{HEADLINE}}</h2><p class="deck">{{ONE_SENTENCE_SUMMARY}}</p>

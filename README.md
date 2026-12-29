@@ -1,10 +1,10 @@
 # The Weekly Machine
 
-An agent skill that researches the week's most important AI and robotics work and publishes it as a newspaper-style web page, readable on a phone or laptop.
+An agent skill that reads the week's most important research papers in AI, deep learning, RL, robot learning and related fields, and publishes them as a newspaper-style web page, readable on a phone or laptop.
 
 ![Design proof](docs/preview.jpg)
 
-*Design proof with background facts about Mars rovers, not a real edition. Photos: NASA/JPL-Caltech and NASA/JPL-Caltech/MSSS.*
+*Layout proof only, not a real edition. Real editions use only material from research papers and their authors. Photos: NASA/JPL-Caltech and NASA/JPL-Caltech/MSSS.*
 
 ## Instructions for the agent
 
@@ -19,31 +19,33 @@ If you were given this repository, do this:
 
 ### What you need
 
-- Web access for research and photos
+- Web access to papers, their code and their project pages
 - The ability to write an HTML file and send it or share a link
 - A scheduler for the weekly run
 - Somewhere to keep `covered.md` and the edition number between runs
 
 ### Making an edition
 
-1. **Research** the past seven days: arXiv (cs.AI, cs.LG, cs.CL, cs.CV, cs.RO), research blogs, journals and conference announcements.
-2. **Verify** by opening every source. Label each item preprint, peer-reviewed or company announcement.
+**The one rule:** every story is about a research paper, and uses only the paper, its released code and files, and the figures, photos, videos and GIFs its authors published. No news articles, third-party blogs, stock photos, AI-generated images or facts from memory.
+
+1. **Find** papers from the past seven days (arXiv, OpenReview, proceedings).
+2. **Read** each paper, and open its project page and code.
 3. **Choose** what matters. There is no fixed number of stories.
-4. **Write** in plain language: what was done, what was found, why it matters, what is unproven.
-5. **Find photos** licensed for reuse, for example from Wikimedia Commons or NASA. Check each licence and credit it. If a site rate-limits you, slow down or use another source.
-6. **Fill** [`template.html`](skills/weekly-machine/template.html). Replace every `{{...}}`, repeat article and section blocks as needed, and escape text taken from the web.
-7. **Check** the page at phone and laptop widths. No `{{` should remain, and every link and image should load.
+4. **Write** in plain language: what the authors did, what they report, why they say it matters and which limits they state.
+5. **Show** the authors' own figures, videos and GIFs, credited and linked.
+6. **Fill** [`template.html`](skills/weekly-machine/template.html). Replace every `{{...}}`, repeat blocks as needed, and escape text taken from the web.
+7. **Check** the page at phone and laptop widths. No `{{` should remain, and every link and media file should load.
 8. **Deliver** it with the top three headlines in the message, then update `covered.md`.
 
 ### Where each part goes in the template
 
 | Part | Block |
 |---|---|
-| Biggest breakthrough | `front`, the large article |
+| Most important paper | `front`, the large article |
 | One or two shorter stories | `side` |
-| AI, Robotics, One idea explained, Open questions | one `section` each |
+| Deep learning, RL, Robot learning and other topics; optional One idea explained and Open questions | one `section` each |
 
-A block with no source link or photo of its own (such as an idea or an open question) can leave those elements out.
+Every block links its paper. A paper with no usable picture gets no figure.
 
 ## Prompt to give your agent
 

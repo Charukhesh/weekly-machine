@@ -1,38 +1,50 @@
 ---
 name: weekly-machine
-description: Research and publish The Weekly Machine, a newspaper-style weekly edition on the most important AI and robotics research and breakthroughs, with colour photos, readable on a phone or laptop. Use when asked to make, send or schedule the paper.
+description: Research and publish The Weekly Machine, a newspaper-style weekly edition built only from research papers in AI, deep learning, reinforcement learning, robot learning and related fields, using the authors' own figures, photos, videos and GIFs, readable on a phone or laptop. Use when asked to make, send or schedule the paper.
 ---
 
 # The Weekly Machine
 
-A weekly newspaper on AI and robotics research, laid out like a classic broadsheet.
+A weekly newspaper about research papers in AI, deep learning, reinforcement learning (RL), robot learning and related fields, laid out like a classic broadsheet.
+
+## The one rule
+Research papers are the only subject, and each paper's own material is the only source. Allowed:
+- the paper itself, including its appendix and supplement
+- the code and data files the authors released for it
+- the videos, GIFs, photos and figures the authors published, including on their official project page or repository
+
+Not allowed: news articles, third-party blogs or social posts, company announcements without a paper, stock or archive photos, AI-generated images, and facts from your own memory. If something is not in the paper's material, leave it out.
 
 ## What goes in
-- The important research topics and breakthroughs of the past seven days.
+- The important papers of the past seven days.
 - No fixed number of stories or reading time: more in a big week, fewer in a quiet one.
-- A lead story (the biggest breakthrough), then AI, Robotics, one idea explained in plain words, and open questions worth researching.
+- A lead story (the most important paper), then sections by topic, such as Deep learning, RL and Robot learning.
+- Optional: "One idea explained" and "Open questions", taken only from what the week's papers say, with a link to the paper.
 
 ## Gathering
-1. Search arXiv (cs.AI, cs.LG, cs.CL, cs.CV, cs.RO), university and company research blogs, journals and conference announcements for the past seven days.
-2. Open every source before writing about it, and link it.
-3. Label each item: preprint, peer-reviewed or company announcement.
-4. Never invent a story, number, quote or photo. Say "the authors report" for claims nobody else has checked.
-5. Read `covered.md` and skip repeats unless there is a real update. Add this week's items to it afterwards.
+1. Search for papers from the past seven days: arXiv (cs.LG, cs.AI, cs.RO, cs.CL, cs.CV, stat.ML), OpenReview and conference or journal proceedings. Search tools may help you find a paper; do not write from them.
+2. Read each paper before writing about it. Open its project page and code if it links to them.
+3. Confirm that a page, repository or video is the authors' own: the paper links to it, or it names the same authors and paper.
+4. Label each story preprint or peer-reviewed, and link the paper, code and video that exist.
+5. Never invent a result, number, quote or image. Say "the authors report" for results.
+6. Read `covered.md` and skip repeats unless the paper has a substantial new version. Add this week's papers to it afterwards.
 
 ## Writing
-Plain language. Each story says what was done, what was found, why it matters and what is still unproven. The lead gets several paragraphs; others one or two.
+Plain language. Each story says what the authors did, what they report, why they say it matters and which limits they state. The lead gets several paragraphs; others one or two.
 
-## Photos
-- Use only images licensed for reuse (public domain or Creative Commons). Credit the author and licence under each.
-- Prefer colour. A photo that does not show the story itself is captioned "File photo".
-- No suitable photo: leave the figure out. Never use an AI-generated image as a news photo.
+## Figures, videos and GIFs
+- Use only the paper's own material. Show figures whole; do not crop, redraw or recolour them.
+- Under each, credit the authors, name the paper and figure number, link the source, and give its licence if stated.
+- Videos and GIFs: show them in the page where possible, otherwise show a still and link the original. Email may not play video, so always include the link.
+- The edition is for the reader's own use. Do not publish it publicly unless every licence allows that.
+- A paper with no usable picture gets a text-only story.
 
 ## Layout
-Copy `template.html` and replace every `{{...}}`. Sections: AI, Robotics, One idea explained, Open questions. It shows columns on a laptop and one column on a phone. Do not copy any real newspaper's name or logo.
+Copy `template.html` and replace every `{{...}}`. It shows columns on a laptop and one column on a phone. Do not copy any real newspaper's name or logo.
 
 ## Design rules (keep the page from looking generated)
 Based on Anthropic's frontend-design skill.
-- White page, black type. Colour comes from the photos, plus one blue for links.
+- White page, black type. Colour comes from the papers' figures and photos, plus one blue for links.
 - No coloured label pills, small capital labels, dot-separated lines, arrows, gradients, shadows, rounded cards or emoji.
 - Do not colour or italicise a single word in a headline.
 - Rules separate stories; they are never decoration.
@@ -42,4 +54,4 @@ Based on Anthropic's frontend-design skill.
 ## Delivery
 - Once a week. On first run, ask the reader for the day, time, time zone and how to receive it.
 - Deliver a link or the HTML file, and put the week's top three headlines in the message itself.
-- If a search, source or photo failed, say so in the message.
+- If a search, paper or media file failed, say so in the message.

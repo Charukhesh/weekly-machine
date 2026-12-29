@@ -35,7 +35,7 @@ Simpler language, same technical detail. Write in short, plain sentences the rea
 Each story says what the authors did, what they report, why they say it matters and which limits they state, or that the paper states none. The lead gets several paragraphs; others one or two.
 
 ### Humanizer pass
-After drafting, edit the story text with the humanizer skill in `skills/humanizer/SKILL.md` (from [blader/humanizer](https://github.com/blader/humanizer), MIT) as a final pass. Remove AI-writing tells such as staged openers, not-X-but-Y contrasts, forced triads, dash-joined clauses, inflated claims and filler, so it reads like a person wrote it for the reader.
+After drafting, edit the story text with the humanizer skill as a final pass. It is installed beside this one, at `../humanizer/SKILL.md` relative to this file (from [blader/humanizer](https://github.com/blader/humanizer), MIT). If you cannot find it, say so in the message. Remove AI-writing tells such as staged openers, not-X-but-Y contrasts, forced triads, dash-joined clauses, inflated claims and filler, so it reads like a person wrote it for the reader.
 
 Two rules in this skill override the humanizer skill where they conflict:
 - Never add a fact, example, name, date or detail that is not in the paper's own material. The humanizer skill's suggestion that an editor may add a known true fact does not apply here. The one rule wins.

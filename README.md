@@ -62,6 +62,14 @@ delivered [by email to my address / in chat].
 
 The layout has been checked at phone and laptop widths. A full test edition has been produced end to end, approved, and scheduled weekly, with the simpler-language and humanizer rules above added from that run.
 
+## Support
+
+If you like this skill, please star this repository and share it. Please also support my [Agensi page](https://www.agensi.io/creators/charukhesh) and check out my other skills there.
+
+## Contributing
+
+Pull requests are open to anyone who genuinely wants to improve this product.
+
 ## Credits
 
 Design rules draw on Anthropic's [frontend-design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) skill. The writing pass uses [blader/humanizer](https://github.com/blader/humanizer) (MIT, vendored in `skills/humanizer/` with its licence). Fonts load from Google Fonts.

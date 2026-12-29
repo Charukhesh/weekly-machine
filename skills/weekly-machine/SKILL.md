@@ -30,7 +30,18 @@ Not allowed: news articles, third-party blogs or social posts, company announcem
 6. Read `covered.md` and skip repeats unless the paper has a substantial new version. Add this week's papers to it afterwards.
 
 ## Writing
-Plain language. Each story says what the authors did, what they report, why they say it matters and which limits they state. The lead gets several paragraphs; others one or two.
+Simpler language, same technical detail. Write in short, plain sentences the reader can understand easily. Explain each technical term in ordinary words the first time it appears, then use the term itself. Keep every number, comparison, condition, caveat and limitation the authors state: simpler words, never fewer facts. Do not round away reported precision or drop protocol details that change how a result should be read (single run, peak step, self-run benchmark, sped-up clips). Say what the authors did in concrete terms, and keep the method's name and its technical terms in the text, explained in plain words. Do not replace a precise term (ratio-free, off-policy, backbone features, held-out, end-effector) with a vaguer paraphrase and drop the term.
+
+Each story says what the authors did, what they report, why they say it matters and which limits they state, or that the paper states none. The lead gets several paragraphs; others one or two.
+
+### Humanizer pass
+After drafting, edit the story text with the humanizer skill in `skills/humanizer/SKILL.md` (from [blader/humanizer](https://github.com/blader/humanizer), MIT) as a final pass. Remove AI-writing tells such as staged openers, not-X-but-Y contrasts, forced triads, dash-joined clauses, inflated claims and filler, so it reads like a person wrote it for the reader.
+
+Two rules in this skill override the humanizer skill where they conflict:
+- Never add a fact, example, name, date or detail that is not in the paper's own material. The humanizer skill's suggestion that an editor may add a known true fact does not apply here. The one rule wins.
+- Keep every number, technical term explained in plain words, comparison, condition, caveat, limitation and "the authors report" attribution. If a humanizer edit would drop or blur any of these, keep the original wording.
+
+Headlines, captions, credits, licences and links stay as the layout and figures rules require.
 
 ## Figures, videos and GIFs
 - Use only the paper's own material. Show figures whole; do not crop, redraw or recolour them.

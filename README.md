@@ -11,7 +11,7 @@ An agent skill that reads the week's most important research papers in AI, deep 
 If you were given this repository, do this:
 
 1. Read [`skills/weekly-machine/SKILL.md`](skills/weekly-machine/SKILL.md) and follow it. It is the source of truth.
-2. Install it: copy the `skills/weekly-machine` folder into your skills directory (for example `~/.agents/skills/` or `~/.claude/skills/`). If you cannot install skills, keep the two files and follow them directly.
+2. Install it: copy the `skills/weekly-machine` and `skills/humanizer` folders into your skills directory (for example `~/.agents/skills/` or `~/.claude/skills/`). The humanizer skill, from [blader/humanizer](https://github.com/blader/humanizer) under the MIT licence, is the final writing pass. If you cannot install skills, keep the files and follow them directly.
 3. Ask the reader for the delivery day, time, time zone and channel (email or chat).
 4. Make a test edition covering the past seven days and send it.
 5. After the reader approves it, schedule it weekly.
@@ -32,7 +32,7 @@ If you were given this repository, do this:
 1. **Find** papers from the past seven days (arXiv, OpenReview, proceedings).
 2. **Read** each paper, and open its project page and code.
 3. **Choose** what matters. There is no fixed number of stories.
-4. **Write** in plain language: what the authors did, what they report, why they say it matters and which limits they state.
+4. **Write** in simpler language without losing technical detail: short plain sentences, each technical term explained in ordinary words on first use, and every number, condition, caveat and limitation kept. Each story says what the authors did, what they report, why they say it matters and which limits they state. Then run the humanizer skill over the text as a final pass, removing AI-writing tells. Never add a fact that is not in the paper's own material, and never drop a number, term or caveat for style.
 5. **Show** the authors' own figures and GIFs, converting their videos to short GIFs, credited and linked to the original.
 6. **Fill** [`template.html`](skills/weekly-machine/template.html). Replace every `{{...}}`, repeat blocks as needed, and escape text taken from the web.
 7. **Check** the page at phone and laptop widths. No `{{` should remain, and every link and media file should load.
@@ -58,11 +58,11 @@ delivered [by email to my address / in chat].
 
 ## Status
 
-The layout has been checked at phone and laptop widths with placeholder content. A full edition has not yet been produced and scheduled end to end.
+The layout has been checked at phone and laptop widths. A full test edition has been produced end to end, approved, and scheduled weekly, with the simpler-language and humanizer rules above added from that run.
 
 ## Credits
 
-Design rules draw on Anthropic's [frontend-design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) skill. Fonts load from Google Fonts.
+Design rules draw on Anthropic's [frontend-design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) skill. The writing pass uses [blader/humanizer](https://github.com/blader/humanizer) (MIT, vendored in `skills/humanizer/` with its licence). Fonts load from Google Fonts.
 
 ## License
 

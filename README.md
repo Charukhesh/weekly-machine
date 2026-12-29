@@ -6,6 +6,8 @@ An agent skill that reads the week's most important research papers in AI, deep 
 
 *Layout proof only, not a real edition. Real editions use only material from research papers and their authors. Photos: NASA/JPL-Caltech and NASA/JPL-Caltech/MSSS.*
 
+Also listed on Agensi as a free skill: [agensi.io/skills/weekly-machine](https://www.agensi.io/skills/weekly-machine).
+
 ## Instructions for the agent
 
 If you were given this repository, do this:

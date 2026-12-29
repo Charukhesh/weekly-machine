@@ -60,3 +60,7 @@ The layout has been checked at phone and laptop widths with placeholder content.
 ## Credits
 
 Design rules draw on Anthropic's [frontend-design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) skill. Fonts load from Google Fonts.
+
+## License
+
+[MIT](LICENSE). The photos in `docs/preview.jpg` are from NASA/JPL-Caltech and MSSS and are not covered by this licence; see NASA's media usage guidelines.
